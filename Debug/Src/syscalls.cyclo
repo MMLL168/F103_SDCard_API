@@ -1,0 +1,8 @@
+../Src/syscalls.c:13:9:_sbrk	3
+../Src/syscalls.c:32:5:_close	1
+../Src/syscalls.c:36:5:_fstat	1
+../Src/syscalls.c:41:5:_isatty	1
+../Src/syscalls.c:45:5:_lseek	1
+../Src/syscalls.c:49:5:_read	2
+../Src/syscalls.c:57:5:_write	2
+../Src/syscalls.c:65:5:__io_getchar	1

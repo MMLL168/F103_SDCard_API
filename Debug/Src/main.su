@@ -1,0 +1,4 @@
+../Src/main.c:89:5:__io_putchar	16	static
+../Src/main.c:95:5:main	24	static
+../Src/main.c:288:6:SystemClock_Config	72	static
+../Src/main.c:343:6:_Error_Handler	16	static

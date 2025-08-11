@@ -1,0 +1,5 @@
+../Src/user_diskio.c:108:9:USER_initialize	1
+../Src/user_diskio.c:124:9:USER_status	1
+../Src/user_diskio.c:143:9:USER_read	1
+../Src/user_diskio.c:165:9:USER_write	1
+../Src/user_diskio.c:188:9:USER_ioctl	1
